@@ -22,9 +22,28 @@ body{
 }
 .box4{
     background-color: rgb(169, 28, 150);
+    animation-name: color;
+    animation-duration: 0.2s;
+    animation-iteration-count: infinite;
 }
 
-
+@keyframes color {
+    10%{
+        background-color: aquamarine;
+    }
+    10%{
+        background-color: rgb(24, 52, 180);
+    }
+    30%{
+        background-color: rgb(7, 89, 62);
+    }
+    50%{
+        background-color: rgb(96, 137, 95);
+    }
+    75%{
+        background-color: rgb(57, 183, 12);
+    }
+} 
 
 
 
